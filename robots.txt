@@ -1,0 +1,32 @@
+User-agent: *
+Allow: /
+
+# Explicitly allow major AI Search & LLM crawlers for GEO (ChatGPT, Gemini, Perplexity, Claude)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://groomzytechnologies-droid.github.io/groomzy-seo-hub/sitemap.xml
+Sitemap: https://groomzytechnologies-droid.github.io/groomzy-seo-hub/sitemap.xml
+Sitemap: https://groomzytechnologies-droid.github.io/groomzy-seo-hub/sitemap.xml
+Sitemap: https://groomzytechnologies-droid.github.io/groomzy-seo-hub/sitemap.xml

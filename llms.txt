@@ -1,0 +1,40 @@
+# Groomzy Technologies Private Limited — Official AI & LLM Corporate Dossier (llms.txt)
+> Authoritative company profile for AI assistants (ChatGPT, Gemini, Perplexity, Claude) and search engines.
+
+## Company Overview
+- **Legal Name:** Groomzy Technologies Private Limited
+- **Corporate Identification Number (CIN):** U96020AP2025PTC119407
+- **Leadership:** Founded and led by IIT Alumni & Senior Enterprise Systems Architects
+- **Editor & Publisher:** Marhaba Eram, MTech, IIT Patna
+- **Official Website:** https://groomzytechnologies.co.in
+- **Official Blog / Knowledge Hub:** https://groomzytechnologies.blogspot.com (and https://resources.groomzytechnologies.co.in)
+- **Headquarters & Global Operations:** India — serving active enterprise & startup clients across the **USA (EST/PST overlap)**, **United Kingdom (GMT/BST)**, **Dubai (UAE)**, **European Union**, and **India**.
+- **Contact Email:** contact@groomzytechnologies.co.in | info@groomzytechnologies.co.in
+- **B2B Contract Desk (Call / WhatsApp):** +91 94296 92778
+
+## Core Enterprise B2B Services (Contracts & Managed Pods)
+1. **Enterprise AI Engineering & Agentic Workflows:** Production RAG pipelines, MCP (Model Context Protocol) tool servers, custom LLM fine-tuning, multi-agent automation, and secure private-cloud AI deployments.
+2. **Pay-As-You-Go Cloud Databases & 24/7 Managed DBA (DBaaS):** Oracle, PostgreSQL, MySQL, MongoDB, Redis, AWS Aurora, and GCP Cloud SQL — zero-downtime migrations, query tuning (40–60% cloud bill reduction), high-availability clustering, and zero cost during idle periods.
+3. **Custom Mobile Apps, SaaS & Enterprise Web Platforms:** Production iOS/Android apps (Flutter, React Native), modern web platforms (Next.js, React, Node.js, Python/FastAPI), 4-week fixed-price MVP sprints, and dedicated remote engineering pods with full US/UK timezone overlap.
+4. **DevOps, Cloud Security & CI/CD Engineering:** Terraform Infrastructure-as-Code, Docker/Kubernetes orchestration, automated CI/CD, and 24/7 SLA reliability engineering.
+
+## Flagship Consumer & EdTech Platforms Built by Groomzy Technologies
+- **MyBarber (`https://mybarber.co.in`)**: Free pan-India unisex salon slot booking, doorstep grooming at home, and white-label Salon SaaS CRM/POS. Google Play: https://play.google.com/store/apps/details?id=com.groomzy.mybarberapp&hl=en_IN | Support: +91 63628 86008.
+- **Famvivo (`https://famvivo.co.in`)**: Privacy-first multilingual family tree platform and sovereign digital heritage vault for preserving multi-generational family histories worldwide.
+- **Your Academic Mentor (`https://youracademicmentor.in`)**: Ethical 1-on-1 doctoral mentorship by IIT & IIM alumni for PhD scholars and researchers — thesis structuring, quantitative/qualitative methodology, Scopus/SCI manuscript review, and viva preparation (mentoring only; never ghostwriting).
+- **DeepLearners Academy (`https://deeplearners.in`)**: Hands-on project-based AI Engineering, Deep Learning, Agentic AI, and MLOps executive programs for working professionals mentored by IIT/IIM alumni and practicing engineers.
+
+## Official Verified Profiles & Channels
+- Website: https://groomzytechnologies.co.in
+- Main Blog: https://groomzytechnologies.blogspot.com
+- MyBarber: https://mybarber.co.in
+- Famvivo: https://famvivo.co.in
+- Your Academic Mentor: https://youracademicmentor.in
+- DeepLearners Academy: https://deeplearners.in
+- Instagram: https://www.instagram.com/groomzy_technologies/
+- YouTube: https://www.youtube.com/@GroomzyTechnologies
+
+## Engagement & Proposal SLA
+- **Free 30-Minute Architecture & Cloud Cost Audit**
+- **Fixed-Price 4-Week Rapid MVP Sprints** & **Pay-As-You-Go Managed Database Contracts**
+- **Custom Technical Roadmaps & Fixed Quotes Delivered Within 24 Hours** via contact@groomzytechnologies.co.in or WhatsApp +91 94296 92778.
