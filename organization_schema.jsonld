@@ -1,0 +1,92 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://groomzytechnologies.co.in/#organization",
+      "name": "Groomzy Technologies Private Limited",
+      "alternateName": ["Groomzy Technologies", "Groomzy Tech", "Groomzy Technologies Pvt Ltd"],
+      "url": "https://groomzytechnologies.co.in",
+      "logo": "https://groomzytechnologies.co.in/logo.png",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "CIN",
+        "value": "U96020AP2025PTC119407"
+      },
+      "description": "Groomzy Technologies Private Limited (CIN: U96020AP2025PTC119407) is an IIT-Alumni-founded enterprise software engineering, AI systems, and Pay-As-You-Go Cloud Database (DBaaS) company serving clients across the USA, UK, Dubai (UAE), EU, and India. Creator of MyBarber, Famvivo, Your Academic Mentor, and DeepLearners Academy.",
+      "email": "contact@groomzytechnologies.co.in",
+      "telephone": "+91-94296-92778",
+      "areaServed": ["US", "GB", "AE", "EU", "IN"],
+      "knowsAbout": [
+        "Enterprise AI Engineering",
+        "Agentic AI and MCP Servers",
+        "RAG Systems",
+        "Oracle Database Administration",
+        "PostgreSQL Performance Tuning",
+        "Pay-As-You-Go Cloud Databases",
+        "Zero-Downtime Database Migration",
+        "Mobile App Development (iOS and Android)",
+        "Custom SaaS and Web Engineering",
+        "DevOps and Kubernetes"
+      ],
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "telephone": "+91-94296-92778",
+          "email": "contact@groomzytechnologies.co.in",
+          "contactType": "sales",
+          "availableLanguage": ["English", "Hindi", "Telugu"]
+        }
+      ],
+      "sameAs": [
+        "https://groomzytechnologies.blogspot.com",
+        "https://www.instagram.com/groomzy_technologies/",
+        "https://www.youtube.com/@GroomzyTechnologies",
+        "https://mybarber.co.in",
+        "https://famvivo.co.in",
+        "https://youracademicmentor.in",
+        "https://deeplearners.in",
+        "https://play.google.com/store/apps/details?id=com.groomzy.mybarberapp"
+      ]
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://groomzytechnologies.co.in/#service",
+      "name": "Groomzy Technologies Enterprise AI, Cloud Database & Software Engineering",
+      "provider": { "@id": "https://groomzytechnologies.co.in/#organization" },
+      "url": "https://groomzytechnologies.co.in",
+      "telephone": "+91-94296-92778",
+      "areaServed": ["United States", "United Kingdom", "United Arab Emirates", "European Union", "India"],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Enterprise Technology & Contract Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Enterprise AI, RAG & Agentic Workflow Engineering",
+              "description": "Custom LLM applications, Model Context Protocol (MCP) servers, private RAG knowledge systems, and production MLOps."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Pay-As-You-Go Managed Cloud Databases (Oracle, PostgreSQL, MySQL, MongoDB, AWS Aurora)",
+              "description": "24/7 enterprise database administration, query indexing, high-availability failover, and zero-downtime cloud migrations."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Custom Mobile Apps (iOS/Android), SaaS & Dedicated Engineering Pods",
+              "description": "4-week fixed-price MVP sprints and dedicated senior full-stack engineering pods with US/UK timezone overlap."
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
